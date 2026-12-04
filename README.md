@@ -34,3 +34,12 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Answers
+
+- Why do we await `params` in Next.js 16?
+`Answer:` In Next.js 16, `params` is asynchronous, so await it before reading dynamic route values.
+- When does `loading.tsx` show, and when does `error.tsx` show?
+`Answer:` `loading.tsx` appears while a route segment is loading, while `error.tsx` appears when that segment throws an error.
+- Why must `error.tsx` start with `"use client"`?
+`Answer:` `error.tsx` must be a Client Component because error boundaries use client-side React features.
