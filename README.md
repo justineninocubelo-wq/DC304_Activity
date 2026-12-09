@@ -43,3 +43,14 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 `Answer:` `loading.tsx` appears while a route segment is loading, while `error.tsx` appears when that segment throws an error.
 - Why must `error.tsx` start with `"use client"`?
 `Answer:` `error.tsx` must be a Client Component because error boundaries use client-side React features.
+
+## SEARCHABLE PROJECTS PAGE
+
+Answer in your own words, 1 to 2 sentences each:
+
+- Which of your files are Client Components, and why?
+- `Answer:` The project-search.tsx and favorite-button.tsx are Client Components because they use useState and allow users to interact with the page. The error.tsx and like-button.tsx are also Client Components because they need client-side features.
+- Why is your /projects page not a Client Component?
+- `Answer:` My /projects page is not a Client Component because its job is only to get and display the project list. It does not need any interactive features like useState.
+- How does the list get from the server page to the search box?
+- `Answer:` The server page gets the project list from lib/projects.ts and passes it to ProjectSearch through props. The search box then uses that list to show the projects that match what the user types.
